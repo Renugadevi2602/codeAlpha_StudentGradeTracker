@@ -39,20 +39,15 @@ Requirements
 - Visual Studio Code or any Java IDE
 
 How to Run
-
-1. Clone the repository
-
-git clone https://github.com/Renugadevi2602/StudentGradeTracker.git
-
-2. Open the project folder
+1.Open the project folder
 
 cd StudentGradeTracker
 
-3. Compile the Java file
+2. Compile the Java file
 
 javac StudentGradeTracker.java
 
-4. Run the application
+3. Run the application
 
 java StudentGradeTracker
 
